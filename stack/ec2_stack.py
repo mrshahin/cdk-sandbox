@@ -28,4 +28,5 @@ class SandboxEc2Stack(Stack):
             instance_type=ec2.InstanceType("t3.micro"),
             machine_image=ec2.MachineImage.latest_amazon_linux2023(),
             vpc=vpc,
+            associate_public_ip_address=False,
         )
